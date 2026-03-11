@@ -48,3 +48,8 @@ python3 main.py
 * **MediaPipe:** Landmark and Iris tracking.
 * **NumPy / Sounddevice:** Sine-wave audio feedback.
 * **Subprocess:** macOS `say` for speech output.
+
+  
+---
+
+*Created by Andrea Maffiotto.*
